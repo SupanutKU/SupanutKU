@@ -47,5 +47,5 @@
 </p>
 
 ---
-s
+
 <p align="center"><sub>Thanks for visiting my profile. Feel free to explore my repositories.</sub></p>
