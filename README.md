@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="assets/profile-header.svg" alt="Your Name — code, curiosity, continuous learning" width="100%">
-</p>
-
-<h1 align="center">Hi, I'm [Your Name] 👋</h1>
+<h1 align="center">Hi, I'm [SUPANUT CHUEADEE] 👋</h1>
 
 <p align="center">
   <b>Developer | JavaScript · Python · C · React</b><br>
