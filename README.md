@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/GitHub-supanutku-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: supanutku">
   </a>
   <a href="mailto:Supanut.chue@ku.th">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Supanut">
+    <img src="https://img.shields.io/badge/Email-Supanut.chue%40ku.th-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: Supanut.chue@ku.th">
   </a>
 </p>
 
