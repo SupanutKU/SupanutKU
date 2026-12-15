@@ -1,43 +1,51 @@
-<h1 align="center">Hi, I'm [SUPANUT CHUEADEE] 👋</h1>
+<h1 align="center">Hi, I'm Supanut Chueadee </h1>
 
 <p align="center">
-  <b>Developer | JavaScript · Python · C · React</b><br>
-  [A short, specific line about what you build or what you're studying.]
+  <strong>Aspiring Software Developer</strong><br>
+  Interested in software development and building useful things with code.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a> ·
-  <a href="https://your-portfolio.com">Portfolio</a> ·
-  <a href="mailto:you@example.com">Email</a>
+  <a href="https://github.com/supanutku">
+    <img src="https://img.shields.io/badge/GitHub-supanutku-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: supanutku">
+  </a>
+  <a href="mailto:Supanut.chue@ku.th">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Supanut">
+  </a>
 </p>
 
-## About
+## About me
 
-- 🔭 Building **[current project or area of focus]**
-- 🌱 Exploring **[technology or topic you're learning]**
-- 🤝 Open to **[internships, collaborations, or open-source contributions]**
+- 💻 Interested in **software development and programming**
+- 🌱 Currently learning **JavaScript, C, Python, C++, React, and TypeScript**
+- 🤝 Open to **internships and open-source collaboration**
 
 ## Technical skills
 
-**Programming languages**  
-<img src="https://skillicons.dev/icons?i=js,python,c" alt="JavaScript, Python, and C" height="40">
+### Programming languages
 
-**Frameworks & libraries**  
-<img src="https://skillicons.dev/icons?i=react" alt="React" height="40">
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,c,cpp,ts" alt="JavaScript, Python, C, C++, and TypeScript" height="44">
+</p>
 
-**Databases**  
-`[Database you use, e.g. PostgreSQL or MongoDB]`
+### Frameworks and libraries
 
-**Tools & platforms**  
-`[Tools you use, e.g. Git, GitHub, or Docker]`
+<p>
+  <img src="https://skillicons.dev/icons?i=react" alt="React" height="44">
+</p>
 
-## Selected projects
+### Databases
 
-- **[Project name](https://github.com/your-username/project-one)** — [What it does and the problem it solves.]  
-  `JavaScript` · `React`
-- **[Project name](https://github.com/your-username/project-two)** — [Your contribution or a notable result.]  
-  `Python` · `C`
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" height="44">
+</p>
+
+### Tools and platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, Visual Studio Code, and Anaconda" height="44">
+</p>
 
 ---
-
-<p align="center"><sub>Thanks for visiting. Feel free to explore my repositories.</sub></p>
+s
+<p align="center"><sub>Thanks for visiting my profile. Feel free to explore my repositories.</sub></p>
